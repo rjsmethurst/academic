@@ -1,4 +1,4 @@
-t<!DOCTYPE HTML>
+<!DOCTYPE HTML>
 <!--
 	Dimension by HTML5 UP
 	html5up.net | @ajlkn
@@ -41,6 +41,7 @@ t<!DOCTYPE HTML>
 							<ul>
 								<li><a href="#research">Research</a></li>
 								<li><a href="#publications">Publications</a></li>
+								<li><a href="#students">Students</a></li>
 								<li><a href="smethurst_CV.pdf">CV</a></li>
 								<li><a href="#awards">Awards</a></li>
 								<li><a href="#software">Software</a></li>
@@ -53,7 +54,8 @@ t<!DOCTYPE HTML>
 						</ul>
 						<ul class="icons">
 							<li><a href="https://www.youtube.com/drbecky" class="icon brands fa-youtube"><span class="label">YouTube</span></a></li>
-							<li><a href="https://www.twitter.com/drbecky_" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+							<li><a href="https://www.tiktok.com/@drbecky_s" class="icon tiktok"><span class="label">TikTok</span></a></li>
+							<li><a href="https://open.spotify.com/show/1guIkiIZRDeFUkuRCd11fX" class="icon brands fa-spotify"><span class="label">Spotify</span></a></li>
 							<li><a href="https://www.instagram.com/drbecky_s" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
 							<!-- <li><a href="https://www.github.com/rjsmethurst" class="icon brands fa-github"><span class="label">GitHub</span></a></li> -->
 						</ul>
@@ -62,152 +64,254 @@ t<!DOCTYPE HTML>
 				<!-- Main -->
 					<div id="main">
 
-						<!-- Intro -->
+						<!-- Research -->
 							<article id="research">
 								<h2 class="major">My Research</h2>
-								<!-- <span class="image main"><img src="images/ohmyuniverse-header-fb.jpg" alt="" /></span> -->
-								<p>
-								My research focusses on the co-evolution of galaxies and their supermassive black holes, in particular the process of quenching whereby galaxies stop forming stars. I wrote a review of the topic in the introduction of <a href="https://arxiv.org/abs/1704.06269">Smethurst et al. (2017)</a> which looked at the environmental dependence of quenching. During my current position as research fellow I am focussing on determining whether active galactic nuclei (AGN) cause quenching of star formation in a galaxy due to negative AGN feedback. </p>
-		
-								<p>I am using the SDSS-IV MaNGA survey data to infer the quenching histories of galaxies hosting AGN (selected using multi-wavelength techniques). The MaNGA survey is an IFU survey which provides spectra in up to 127 mosaic 'spaxels' for each galaxy it targets. Using this spectral data along with my star formation history inference code, <a href="#software">SNITCH</a>, will allow me to determine if AGN are the true cause of quenching in galaxies or if their activity is a consequence of another quenching mechanism. </p>
-		
-								<p><img src="images/manga_example.png" width="100%"></p>
-								<p><i>Figure 1: Image of an example target galaxy from SDSS (left) showing the hexagonal fibre bundle coverage (magenta) with corresponding data from the MaNGA survey showing the spectral index D4000 (middle, a tracer of stellar age) and equivalent width of the Hα emission line (right, a tracer of star formation) resolved across the galaxy in each of the spaxels.</i></p>
-		
-								This work was inspired by a study I completed in my thesis and now published in <a href="https://arxiv.org/abs/1609.00023">Smethurst et al. (2016)</a>. Using a star formation history code I developed, <a href="#software">STARPY</a> I inferred the global quenching histories of over 1000 AGN host galaxies in the SDSS using their optical and NUV photometry. This work showed that across the AGN host galaxy population, there is a higher likelihood for rapid, recent quenching to have occurred than in a mass matched sample of currently inactive galaxies. Whilst it is tempting to claim that this quenching is caused by AGN feedback, we need the follow-up work with the MaNGA survey data in order to confirm this.  <br/>
+								<p>My research focusses on how galaxies and their supermassive black holes (SMBHs) grow and evolve together. In particular, I am interested in how black holes can grow without galaxy mergers, how the shapes (morphologies) of galaxies and structures such as bars both record and drive their evolution, and how feedback from active galactic nuclei (AGN) can shut down, or <i>quench</i>, star formation in a galaxy. To do this I combine large astronomical surveys (such as SDSS, MaNGA, DESI and JWST) with citizen science classifications from <a href="https://www.zooniverse.org/projects/zookeeper/galaxy-zoo">Galaxy Zoo</a>, where I am Deputy Project Scientist, and with cosmological simulations such as Horizon-AGN.</p>
+								<p>My work currently falls into three main themes:</p>
+								<ul>
+								<li><a href="#mergerfree">Merger-free black hole growth</a></li>
+								<li><a href="#morphology">Galaxy morphology: discs, bars and beyond</a></li>
+								<li><a href="#quenching">Quenching and AGN feedback</a></li>
+								</ul>
 								<br/>
-								<p><img src="images/agn_inactive.png" width="100%"></p>
-								<p><i>Figure 2: The difference in the time (left) and rate (right) of quenching in nearby galaxies that host AGN (black, solid) compared to galaxies with inactive SMBHs (red, dashed). The plots are normalised so that the areas underneath the curves are equal. The peaks in the black, solid lines show that recent (∼ 12 Gyr left panel), rapid (∼ 0.1 Gyr right panel) quenching is occurring in the AGN host galaxy population, which is not seen in the inactive galaxy population (red dashed lines), suggesting this quenching may be caused by AGN feedback. Adapted from Figures 4 and 5 in <a href="https://arxiv.org/abs/1609.00023">Smethurst et al. (2016)</a></i>.</p>
-								In Figure 2, you can also see that some AGN host galaxies have quenched slowly, with rates that are more consistent with secular, non-violent processes. This highlights another area of my research, highlighting the importance of non-merger processes in the contribution to black hole growth. In <a href="https://arxiv.org/abs/1705.10793">Simmons, Smethurst Lintott (2017)</a> we showed that a population of bulgeless galaxies had measured supermassive black hole masses 2 orders of magnitude higher than predicted by the black hole mass - bulge mass relation. However, their black hole masses were as expected given their total stellar mass (see Figure 3). This work was followed up by Martin et al. (2018) who showed that this was also the case when tracing the black hole masses through the merger trees of the Horizon-AGN simulation. Martin et al. (2018) showed that in the Horizon-AGN simulations, 65% of the cumulative mass in SMBHs is grown through non-merger processes.<br/> 
+
+								<h3 id="mergerfree">Merger-free black hole growth</h3>
+								<p>Galaxy mergers have long been thought to drive the growth of both galaxies and their SMBHs, building bulges and feeding black holes at the same time, which would explain why black hole mass correlates so tightly with bulge mass. However, a growing body of evidence suggests that most black hole growth happens through slower, <i>secular</i> processes in the absence of mergers. To isolate this growth observationally, I study disc-dominated, 'bulgeless' galaxies, whose lack of a bulge suggests a quiet, merger-free history.</p>
+								<p>In <a href="https://arxiv.org/abs/1705.10793">Simmons, Smethurst &amp; Lintott (2017)</a> we showed that the black holes in 101 disc-dominated galaxies are far more massive than the black hole–bulge mass relation predicts, but are as expected given the total stellar mass of their galaxies (Figure 1). Follow-up observations with the Shane-3m telescope at Lick Observatory (<a href="https://arxiv.org/abs/1909.01355">Smethurst et al. 2019</a>; Figure 2) and the Keck Cosmic Web Imager (<a href="https://arxiv.org/abs/2108.05361">Smethurst et al. 2021</a>) revealed AGN-powered outflows in these galaxies, implying that material must be funnelled into their centres at around one solar mass per year: a rate that bars, spiral arms and cold accretion can achieve without a merger.</p>
+								<p><img src="images/mass_bh_total_mass_fit_with_bulge_limits_INT_simmons13_measurements_linmix_fit.png" width="100%" alt="SMBH mass against bulge stellar mass and total stellar mass for disc-dominated galaxies"></p>
+								<p><i>Figure 1: SMBH mass against the stellar mass of the bulge (upper limits for disc-dominated systems shown by the black arrows; left) and the total stellar mass (right). Adapted from <a href="https://arxiv.org/abs/1705.10793">Simmons, Smethurst &amp; Lintott (2017)</a>.</i></p>
+								<p>Using the Horizon-AGN simulation, we showed that the well-known black hole–galaxy scaling relations persist even in galaxies that have not had a merger since z = 2 (<a href="https://arxiv.org/abs/2211.13677">Smethurst, Beckmann et al. 2024</a>), and that the black holes in these merger-free galaxies spin faster and are preferentially aligned with their host galaxy (<a href="https://arxiv.org/abs/2211.13614">Beckmann, Smethurst et al. 2024</a>).</p>
+								<p>Most recently, my PhD student Sophie Jewell assembled a sample of 2,435 disc-dominated galaxies hosting broad-line AGN from DESI, including 546 bulgeless galaxies: over five times more than any previous sample. The bulgeless galaxies follow the same black hole–stellar mass relation as the wider disc population, but disagree strongly (&gt;7σ) in the black hole–bulge mass relation, which is the opposite of what merger-driven co-evolution predicts (<a href="https://arxiv.org/abs/2609.22434">Jewell et al. 2026</a>). Together with Ricarda Beckmann, I have also written a review of massive black holes and their host galaxies for the <a href="https://arxiv.org/abs/2604.25560">Encyclopedia of Astrophysics</a>.</p>
+								<p><img src="images/residual_images_ordered_outflow_rate_images.png" width="100%" alt="Narrowband images of outflows in disc-dominated AGN"></p>
+								<p><i>Figure 2: Reduced narrowband images showing the blueshifted, broadened [OIII] emission from outflows in each disc-dominated galaxy. Listed is the name (top), the outflow rate measured (middle) and the inflow rate calculated (bottom; a lower limit, from the sum of the outflow rate and the accretion rate of the black hole). From <a href="https://arxiv.org/abs/1909.01355">Smethurst et al. (2019)</a>.</i></p>
 								<br/>
-								<p><img src="images/mass_bh_total_mass_fit_with_bulge_limits_INT_simmons13_measurements_linmix_fit.png" width="100%"></p>
-								<p><i>Figure 3: The SMBH mass against stellar mass of the bulge (upper limits for disk-dominated systems shown by the black arrows; left) and the total stellar mass (right). </a></i>.</p>
 
-								This raises the question of what rate gas is inflowed to the centre in systems which have merger-free histories. In <a href="">Smethurst et al. (2019b)</a> we followed up 12 of these disk-dominated AGN with over-massive SMBHs which showed blue-shifted outflows in [OIII] in their SDSS fibre spectra using the Shane-3m at the Lick Observatory. We calculated the outflow rate and the accretion rate of the black hole to determine a lower limit on the inflow rate of material to the centre of these systems which have not undergone a merger. The average inflow rate was ~ 1 solar mass per year. This work provided further evidence that secular mechanisms were sufficient to fuel SMBH growth. </br>
+								<h3 id="morphology">Galaxy morphology: discs, bars and beyond</h3>
+								<p>A galaxy's morphology encodes its history. Through Galaxy Zoo, hundreds of thousands of volunteers classify images of galaxies, giving us detailed visual morphologies for enormous samples. In <a href="https://arxiv.org/abs/2112.04507">Smethurst et al. (2022)</a> we used these to show that selecting galaxies by colour as a proxy for morphology gives badly impure and incomplete samples: even the best optical colour cut gives a sample where only 56% of red galaxies are smooth, and only 56% of smooth galaxies are red.</p>
+								<p>With JWST we can now trace discs back into the early Universe. Using Galaxy Zoo classifications of ~7,000 galaxies in the JWST CEERS survey, we identified a large population of apparently featureless disc galaxies out to z ~ 7.4, and showed that up to 75% of discs are featureless at 3 &lt; z &lt; 7.4 (<a href="https://arxiv.org/abs/2503.21869">Smethurst et al. 2025</a>). This tells us that dynamically cold, disc-dominated galaxies have existed since at least z ~ 7.4.</p>
+								<p>Bars are a key part of this picture, as they can funnel gas towards the centre of a galaxy to fuel both star formation and black hole growth. My former PhD student Tobias Géron led a series of papers on bars showing that:</p>
+								<ul>
+								<li>strong bars facilitate quenching in star-forming galaxies (<a href="https://arxiv.org/abs/2107.06913">Géron et al. 2021</a>);</li>
+								<li>strong bars rotate more slowly than weak bars, suggesting they are more evolved (<a href="https://arxiv.org/abs/2302.05464">Géron et al. 2023</a>);</li>
+								<li>a bar influences its host galaxy the most when it is both strong and slow (<a href="https://arxiv.org/abs/2405.05960">Géron et al. 2024</a>);</li>
+								<li>a significant number of bars exist out to z = 2.5 in JWST imaging, so bar-driven secular evolution is likely important at early times too (<a href="https://arxiv.org/abs/2505.01421">Géron et al. 2025</a>);</li>
+								<li>the slowest bars are found in the most massive galaxies, as simulations predict (<a href="https://arxiv.org/abs/2604.03389">Géron et al. 2026</a>).</li>
+								</ul>
+								<p>My former Masters student Natalia Puczek also showed that bars in dense environments rotate significantly more slowly than bars in low-density environments (<a href="https://arxiv.org/abs/2511.02054">Puczek et al. 2026</a>).</p>
 								<br/>
-								<p><img src="images/residual_images_ordered_outflow_rate_images.png" width="100%"></p>
-								<p><i>Figure 3: The reduced narrowband images showing the blueshifted broadened emission in [OIII] for each galaxy. Listed is the name (top), outflow rate measured (middle) and inflow rate calculated (bottom; lower limit, from addition of the outflow rate and accretion rate of the black hole).</a></i>.</p>
 
-								
-
-
-								<br/><br/>
-								Using <a href="http://github.com/zooniverse/starpy">STARPY</a> I have also looked at the visual morphological dependence of quenching across a sample of over 126,000 galaxies from the SDSS, published in <a href="http://arxiv.org/abs/1501.05955">Smethurst et al. (2015)</a>. In this paper I showed that contrary to previous work the Green Valley is NOT a 'red herring'. More recently I have also looked at the kinematic morphology dependence of quenching using <a href="http://github.com/zooniverse/starpy">STARPY</a> and have found that slow rotators are more likely to quench at a faster rate than fast rotators. This work was undertaken with the MaNGA survey data and has been published in <a href="https://arxiv.org/abs/1709.09175">Smethurst et al. (2018)</a>. 
-								<br/><br/>
-								With my inference code I have been able to study a broad range of different possible quenching mechanisms in order to help understand the bigger picture of galaxy evolution. 
-		
-		
-		
-								</p>
+								<h3 id="quenching">Quenching and AGN feedback</h3>
+								<p>How and why galaxies stop forming stars is one of the key open questions in galaxy evolution. During my PhD I developed <a href="#software">STARPY</a>, a Bayesian code which infers the quenching history of a galaxy from its optical and near-ultraviolet colours. Applying it to over 126,000 galaxies with Galaxy Zoo morphologies, I showed that there are multiple routes through the 'green valley', with smooth and disc galaxies quenching on very different timescales (<a href="http://arxiv.org/abs/1501.05955">Smethurst et al. 2015</a>). I have since used it to study quenching in the group environment (<a href="https://arxiv.org/abs/1704.06269">Smethurst et al. 2017</a>) and in fast and slow rotating galaxies from the MaNGA survey (<a href="https://arxiv.org/abs/1709.09175">Smethurst et al. 2018</a>).</p>
+								<p>Applying STARPY to over 1,000 AGN host galaxies revealed a higher likelihood of rapid, recent quenching than in a mass-matched sample of inactive galaxies (Figure 3; <a href="https://arxiv.org/abs/1609.00023">Smethurst et al. 2016</a>). This raises the question of whether AGN are the <i>cause</i> of this quenching, through negative AGN feedback, or a <i>consequence</i> of another quenching mechanism. To tackle this I developed <a href="#software">SNITCH</a> (<a href="https://arxiv.org/abs/1901.07036">Smethurst et al. 2019</a>), which infers star formation histories from spatially resolved MaNGA spectra (Figure 4).</p>
+								<p><img src="images/agn_inactive.png" width="100%" alt="Quenching times and rates of AGN host galaxies compared to inactive galaxies"></p>
+								<p><i>Figure 3: The difference in the time (left) and rate (right) of quenching in nearby galaxies that host AGN (black, solid) compared to galaxies with inactive SMBHs (red, dashed). The plots are normalised so that the areas underneath the curves are equal. The peaks in the black, solid lines show that recent (∼ 12 Gyr, left panel), rapid (∼ 0.1 Gyr, right panel) quenching is occurring in the AGN host galaxy population, which is not seen in the inactive galaxy population, suggesting this quenching may be caused by AGN feedback. Adapted from Figures 4 and 5 in <a href="https://arxiv.org/abs/1609.00023">Smethurst et al. (2016)</a>.</i></p>
+								<p>Feedback also matters in galaxies that have grown without mergers. The outflows we detect in merger-free AGN have velocities around 30 times greater than the escape velocity of their galaxies, suggesting that AGN feedback regulates the co-evolution of galaxies and their black holes whether or not mergers are involved (<a href="https://arxiv.org/abs/2108.05361">Smethurst et al. 2021</a>). My former summer student Jonah Powley has also developed a new parameter to quantify kinematic disturbances in galaxies, ΔV<sub>⋆−g</sub>, by comparing stellar and gas velocity maps from integral field spectroscopy, and applied it to obscured AGN in MaNGA (<a href="https://arxiv.org/abs/2604.11905">Powley et al. 2026</a>).</p>
+								<p><img src="images/manga_example.png" width="100%" alt="Example MaNGA galaxy with spatially resolved D4000 and H-alpha maps"></p>
+								<p><i>Figure 4: An example target galaxy from SDSS (left) showing the hexagonal fibre bundle coverage (magenta), with corresponding data from the MaNGA survey showing the spectral index D4000 (middle, a tracer of stellar age) and the equivalent width of the Hα emission line (right, a tracer of star formation) resolved across the galaxy in each spaxel.</i></p>
 							</article>
 
-						<!-- Work -->
+						<!-- Publications -->
 							<article id="publications">
 								<h2 class="major">Publications</h2>
-								<!-- <span class="image main"><a href="https://www.amazon.co.uk/Space-Things-You-Should-Know/dp/1841883824/"><img src="images/book_advert_card.jpg" /></a></span> -->
-								<p>Below is a list of my first author publications, with a short description. For a full list of my publications see <a href="https://ui.adsabs.harvard.edu/user/libraries/1zM4f69DTY6axqPLHMXyYQ"> my ADS listing here</a></p>	
-								
-								<p><a href="https://arxiv.org/pdf/2211.13677"><strong>Evidence for non-merger co-evolution of galaxies and their supermassive black holes
-								</strong></a>
-								MNRAS, 527, 10855
-								<em><strong>Smethurst, R. J.</strong> et al. (2021) </em>
-								</br>
-								Using the Horizon-AGN simulation, we find that even in the absence of galaxy mergers, SMBH mass still correlates with galaxy properties like total mass and velocity dispersion, although mergers reduce scatter around these scaling relations. We show that for merger-free galaxies, the co-evolution is dominated by radio-mode feedback, and suggest that the long periods of time between galaxy mergers make an important contribution to the co-evolution between galaxies and SMBHs in all galaxies.
+								<p>Below is a list of my first-author refereed publications, followed by papers led by the PhD students I have supervised, each with a short description. For a full list of my publications see <a href="https://ui.adsabs.harvard.edu/user/libraries/1zM4f69DTY6axqPLHMXyYQ">my ADS listing here</a>.</p>
+								<ul>
+								<li><a href="#firstauthor">First-author publications</a></li>
+								<li><a href="#studentpapers">Papers led by my PhD students</a></li>
+								</ul>
+								<br/>
 
-								
-								<p><a href="https://arxiv.org/pdf/2211.13677"><strong>Supermassive black holes in merger-free galaxies have higher spins which are preferentially aligned with their host galaxy
-								</strong></a>
-								MNRAS, 527, 10867
-								<em>Beckmann, R. S., <strong>Smethurst, R. J.</strong> et al. (2021) </em>
-								</br>
-								Using the Horizon-AGN simulation to test whether the spins of supermassive black holes (SMBH) in merger-free galaxies are higher. We find higher spins (>5σ) for all the merger-free sample selections we make in comparison to the rest of the population. In addition, we find that SMBHs with their growth dominated by BH mergers following galaxy mergers are less likely to be aligned with their galaxy spin than those that have grown through accretion in the absence of galaxy mergers.
-								
-								<p><a href="https://arxiv.org/pdf/2112.04507"><strong>Quantifying the poor purity and completeness of morphological samples selected by galaxy colour
-								</strong></a>
+								<h3 id="firstauthor">First-author publications</h3>
+
+								<p><a href="https://arxiv.org/abs/2503.21869"><strong>Galaxy Zoo JWST: up to 75 per cent of discs are featureless at 3 &lt; z &lt; 7</strong></a>
+								MNRAS, 539, 1359
+								<em><strong>Smethurst, R. J.</strong> et al. (2025)</em>
+								<br/>
+								Combining Galaxy Zoo classifications of ~7,000 galaxies in the JWST CEERS survey with expert visual and parametric morphologies, we identify a substantial population of apparently featureless disc galaxies. The highest-redshift featureless disc we find is at z ~ 7.4, showing that disc-dominated systems have existed since at least this epoch, and we show that up to 75% of discs are featureless at 3.0 &lt; z &lt; 7.4.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/2211.13677"><strong>Evidence for non-merger co-evolution of galaxies and their supermassive black holes</strong></a>
+								MNRAS, 527, 10855
+								<em><strong>Smethurst, R. J.</strong>, Beckmann, R. S. et al. (2024)</em>
+								<br/>
+								Using the Horizon-AGN simulation, we find that even in the absence of galaxy mergers, SMBH mass still correlates with galaxy properties like total mass and velocity dispersion, although mergers reduce scatter around these scaling relations. We show that for merger-free galaxies, the co-evolution is dominated by radio-mode feedback, and suggest that the long periods of time between galaxy mergers make an important contribution to the co-evolution between galaxies and SMBHs in all galaxies.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/2112.04507"><strong>Quantifying the poor purity and completeness of morphological samples selected by galaxy colour</strong></a>
 								MNRAS, 510, 4126
-								<em><strong>Smethurst, R. J.</strong> et al. (2021) </em>
-								</br>
-								The galaxy population shows a strong correlation between colour and morphology, with blue galaxies typically being late-type spirals and red ones being early-type ellipticals. However, we show in this work that using colour as a proxy for visual morphology leads to incomplete and impure samples. The results highlight the limitations of colour-based morphological selection and the need for more accurate visual morphological classifications.
-								
-								
-								<p><a href="https://arxiv.org/pdf/2112.04507"><strong>Quantifying the poor purity and completeness of morphological samples selected by galaxy colour
-								</strong></a>
-								MNRAS, 510, 4126
-								<em><strong>Smethurst, R. J.</strong> et al. (2021) </em>
-								</br>
-								The galaxy population shows a strong correlation between colour and morphology, with blue galaxies typically being late-type spirals and red ones being early-type ellipticals. However, we show in this work that using colour as a proxy for visual morphology leads to incomplete and impure samples. The results highlight the limitations of colour-based morphological selection and the need for more accurate visual morphological classifications.
-								
-								
-								<p><a href="https://arxiv.org/abs/1909.01355"><strong>Kiloparsec-scale AGN outflows and feedback in merger-free galaxies
-								</strong></a>
+								<em><strong>Smethurst, R. J.</strong> et al. (2022)</em>
+								<br/>
+								The galaxy population shows a strong correlation between colour and morphology, with blue galaxies typically being late-type spirals and red ones being early-type ellipticals. However, using Galaxy Zoo morphologies we show that using colour as a proxy for visual morphology leads to incomplete and impure samples: the best single optical colour cut results in a sample where only 56% of red galaxies are smooth and 56% of smooth galaxies are red. The results highlight the limitations of colour-based morphological selection and the need for more accurate visual morphological classifications.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/2108.05361"><strong>Kiloparsec-scale AGN outflows and feedback in merger-free galaxies</strong></a>
 								MNRAS, 507, 3985
-								<em><strong>Smethurst, R. J.</strong> et al. (2021) </em>
-								</br>
-								KCWI IFU observations of 4 disk-dominated `bulgeless' galaxies hosting AGN revealed substantial outflows with large radial extents. The velocities of these outflows were larger than the galaxy escape velocity suggesting AGN feedback could result. If both merger-driven and non-merger-driven SMBH growth lead to co-evolution, this work suggests that co-evolution is regulated by feedback in both scenarios.																
-								
-								<p><a href="https://arxiv.org/abs/1909.01355"><strong>Secularly powered outflows from AGN: the dominance of non-merger driven supermassive black hole growth
-								</strong></a>
-								MNRAS, 489 4016
-								<em><strong>Smethurst, R. J.</strong> et al. (2019b) </em>
-								</br>
-								The SDSS spectra of 12 disk-dominated AGN revealed outflows in [OIII]; we detected 10/12 of these in follow-up narrowband imaging using the Shane-3m at the Lick Observatory. We calculated the outflow rate and the accretion rate of the black hole to determine a lower limit on the inflow rate of material to the centre of these systems which have not undergone a merger. The average inflow rate was ~ 1 solar mass per year. This work provided further evidence that secular mechanisms were sufficient to fuel SMBH growth. </p>
-								
+								<em><strong>Smethurst, R. J.</strong> et al. (2021)</em>
+								<br/>
+								KCWI IFU observations of 4 disc-dominated 'bulgeless' galaxies hosting AGN revealed substantial outflows with large radial extents. The velocities of these outflows were larger than the galaxy escape velocity suggesting AGN feedback could result. If both merger-driven and non-merger-driven SMBH growth lead to co-evolution, this work suggests that co-evolution is regulated by feedback in both scenarios.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/1909.01355"><strong>Secularly powered outflows from AGNs: the dominance of non-merger driven supermassive black hole growth</strong></a>
+								MNRAS, 489, 4016
+								<em><strong>Smethurst, R. J.</strong> et al. (2019b)</em>
+								<br/>
+								The SDSS spectra of 12 disc-dominated AGN revealed outflows in [OIII]; we detected 10/12 of these in follow-up narrowband imaging using the Shane-3m at the Lick Observatory. We calculated the outflow rate and the accretion rate of the black hole to determine a lower limit on the inflow rate of material to the centre of these systems which have not undergone a merger. The average inflow rate was ~ 1 solar mass per year. This work provided further evidence that secular mechanisms were sufficient to fuel SMBH growth.
+								</p>
+
 								<p><a href="https://arxiv.org/abs/1901.07036"><strong>SNITCH: seeking a simple, informative star formation history inference tool</strong></a>
 								MNRAS, 484, 3590
-								<em><strong>Smethurst, R. J.</strong> et al. (2019a) </em>
-								</br>
-								This paper describes <a href="#software">SNITCH</a>, an open source code written in Python, developed to quickly (∼ 2 minutes) infer the parameters describing an analytic SFH model from the emission and absorption features of a galaxy spectrum dominated by star formation gas ionisation. In this paper, we outline the rigorous testing applied to snitch and show that it is both accurate and precise at deriving the SFH of a galaxy spectra.
+								<em><strong>Smethurst, R. J.</strong> et al. (2019a)</em>
+								<br/>
+								This paper describes <a href="#software">SNITCH</a>, an open source code written in Python, developed to quickly (∼ 2 minutes) infer the parameters describing an analytic SFH model from the emission and absorption features of a galaxy spectrum dominated by star formation gas ionisation. In this paper, we outline the rigorous testing applied to SNITCH and show that it is both accurate and precise at deriving the SFH of a galaxy spectrum.
 								</p>
-								<p><a href="https://arxiv.org/abs/1709.09175"><strong>SDSS-IV MaNGA: The Different Quenching Histories of Fast and Slow Rotators</strong></a>
+
+								<p><a href="https://arxiv.org/abs/1709.09175"><strong>SDSS-IV MaNGA: the different quenching histories of fast and slow rotators</strong></a>
 								MNRAS, 473, 2679
 								<em><strong>Smethurst, R. J.</strong> et al. (2018)</em>
-								</br>
-								In this paper we inferred the quenching histories of regular (fast) and non-regular (slow) rotators in the MaNGA sample using <a href="#software">STARPY</a>, an open source Python star formation history inference code. The two galaxy populations are found to have statistically distinguishable (3.2𝞂) distributions of inferred quenching rates.  We find that fast rotators quench at a much wider range of rates than slow rotators, consistent with a wide variety of physical processes such as secular evolution, minor mergers, gas accretion and environmentally driven mechanisms. Quenching is more likely to occur at rapid rates (τ <∼ 1 Gyr) for slow rotators, in agreement with theories suggesting slow rotators are formed in dynamically fast processes, such as major mergers.
+								<br/>
+								In this paper we inferred the quenching histories of regular (fast) and non-regular (slow) rotators in the MaNGA sample using <a href="#software">STARPY</a>, an open source Python star formation history inference code. The two galaxy populations are found to have statistically distinguishable (3.2σ) distributions of inferred quenching rates. We find that fast rotators quench at a much wider range of rates than slow rotators, consistent with a wide variety of physical processes such as secular evolution, minor mergers, gas accretion and environmentally driven mechanisms. Quenching is more likely to occur at rapid rates (τ &lt;∼ 1 Gyr) for slow rotators, in agreement with theories suggesting slow rotators are formed in dynamically fast processes, such as major mergers.
 								</p>
-								<p><a href="https://arxiv.org/abs/1705.10793"><strong>Supermassive Black Holes in Disk-Dominated Galaxies Outgrow their Bulges and Co-Evolve with their Host Galaxies</strong></a>
-								MNRAS, 470, 1559
-								<em>Simmons, B. D., <strong>Smethurst, R. J.</strong> &amp; Lintott, C. J. (2017)</em>
-								</br>
-								In this paper we investigated how supermassive black holes grow in the absence of mergers using a sample of 101 disk-dominated galaxies. Comparing black hole masses to conservative upper limits on bulge masses, we show that the black holes in the sample are typically larger than expected if processes creating bulges are also the primary driver of black hole growth. We suggest that more fundamental processes which contribute to galaxy assembly are also responsible for black hole growth. 
-								</p>
-								<p><a href="https://arxiv.org/abs/1704.06269"><strong>Galaxy Zoo: The interplay of quenching mechanisms in the group environment</strong></a>
+
+								<p><a href="https://arxiv.org/abs/1704.06269"><strong>Galaxy Zoo: the interplay of quenching mechanisms in the group environment</strong></a>
 								MNRAS, 469, 3670
-								<em><strong>Smethurst, R. J.</strong> et al.(2017)</em>
-								</br>
-								Here, we investigate the detailed morphological structures and star formation histories of a sample of SDSS group galaxies using Galaxy Zoo classifications and the inference code <a href="#software">STARPY</a>. Our results suggest that the environment does play a direct role in galaxy quenching through quenching mechanisms which are correlated with the group potential, such as harassment, inter- actions or starvation. Environmental quenching mechanisms which are correlated with satellite velocity, such as ram pressure stripping, are not the main cause of quenching in the group environment. We find that no single mechanism dominates over another, except in the most extreme environments or masses. 
+								<em><strong>Smethurst, R. J.</strong> et al. (2017)</em>
+								<br/>
+								Here, we investigate the detailed morphological structures and star formation histories of a sample of SDSS group galaxies using Galaxy Zoo classifications and the inference code <a href="#software">STARPY</a>. Our results suggest that the environment does play a direct role in galaxy quenching through quenching mechanisms which are correlated with the group potential, such as harassment, interactions or starvation. Environmental quenching mechanisms which are correlated with satellite velocity, such as ram pressure stripping, are not the main cause of quenching in the group environment. We find that no single mechanism dominates over another, except in the most extreme environments or masses.
 								</p>
+
 								<p><a href="https://arxiv.org/abs/1609.00023"><strong>Galaxy Zoo: evidence for rapid, recent quenching within a population of AGN host galaxies</strong></a>
 								MNRAS, 463, 2986
 								<em><strong>Smethurst, R. J.</strong> et al. (2016)</em>
-								</br>
-								We inferred the star formation histories of a sample of 1244 Type 2 AGN from SDSS using <a href="#software">STARPY</a>, and compared them to a control sample of inactive galaxies. We found evidence for recent, rapid quenching occurring in the sample of AGN, which is not the dominant quenching route for the inactive galaxies. However, we also show that histories of rapid quenching cannot account fully for the quenching of all the star formation in a galaxy’s lifetime across the population of quenched AGN host galaxies, and that histories of slower quenching, attributed to secular (non-violent) evolution, are also key in their evolution. This work raised the issue of whether the AGN were the direct cause of the quenching detected, or whether the AGN are a consequence of another quenching mechanism. 
+								<br/>
+								We inferred the star formation histories of a sample of 1244 Type 2 AGN from SDSS using <a href="#software">STARPY</a>, and compared them to a control sample of inactive galaxies. We found evidence for recent, rapid quenching occurring in the sample of AGN, which is not the dominant quenching route for the inactive galaxies. However, we also show that histories of rapid quenching cannot account fully for the quenching of all the star formation in a galaxy’s lifetime across the population of quenched AGN host galaxies, and that histories of slower quenching, attributed to secular (non-violent) evolution, are also key in their evolution. This work raised the issue of whether the AGN were the direct cause of the quenching detected, or whether the AGN are a consequence of another quenching mechanism.
 								</p>
-								<p><a href="http://arxiv.org/abs/1501.05955"><strong>Galaxy Zoo: Evidence for Diverse Star Formation Histories through the Green Valley</strong></a>
+
+								<p><a href="http://arxiv.org/abs/1501.05955"><strong>Galaxy Zoo: evidence for diverse star formation histories through the green valley</strong></a>
 								MNRAS, 450, 435
 								<em><strong>Smethurst, R. J.</strong> et al. (2015)</em>
-								</br>
-								In this paper we introduce the star formation history inference code <a href="#software">STARPY</a>, which uses the NUV and optical photometry as inputs. We applied this code to a large population of galaxies across the red sequence, green valley and blue cloud. We found a clear difference between the quenching time-scales preferred by early- and late-type galaxies, with three possible routes through the green valley dominated by early- (rapid time-scales, attributed to major mergers), intermediate- (intermediate time-scales, attributed to minor mergers and galaxy interactions) and late-type (slow time-scales, attributed to secular evolution) galaxies. We hypothesize that morphological changes occur in systems which have undergone quenching with an exponential time-scale τ < 1.5 Gyr, in order for the evolution of galaxies in the green valley to match the ratio of early- to late-type galaxies observed in the red sequence.
+								<br/>
+								In this paper we introduce the star formation history inference code <a href="#software">STARPY</a>, which uses the NUV and optical photometry as inputs. We applied this code to a large population of galaxies across the red sequence, green valley and blue cloud. We found a clear difference between the quenching time-scales preferred by early- and late-type galaxies, with three possible routes through the green valley dominated by early- (rapid time-scales, attributed to major mergers), intermediate- (intermediate time-scales, attributed to minor mergers and galaxy interactions) and late-type (slow time-scales, attributed to secular evolution) galaxies. We hypothesize that morphological changes occur in systems which have undergone quenching with an exponential time-scale τ &lt; 1.5 Gyr, in order for the evolution of galaxies in the green valley to match the ratio of early- to late-type galaxies observed in the red sequence.
 								</p>
-							
-							
+
+								<h4>Other key papers</h4>
+
+								<p><a href="https://arxiv.org/abs/2211.13614"><strong>Supermassive black holes in merger-free galaxies have higher spins which are preferentially aligned with their host galaxy</strong></a>
+								MNRAS, 527, 10867
+								<em>Beckmann, R. S., <strong>Smethurst, R. J.</strong> et al. (2024)</em>
+								<br/>
+								Using the Horizon-AGN simulation to test whether the spins of supermassive black holes (SMBH) in merger-free galaxies are higher. We find higher spins (&gt;5σ) for all the merger-free sample selections we make in comparison to the rest of the population. In addition, we find that SMBHs with their growth dominated by BH mergers following galaxy mergers are less likely to be aligned with their galaxy spin than those that have grown through accretion in the absence of galaxy mergers.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/1705.10793"><strong>Supermassive black holes in disk-dominated galaxies outgrow their bulges and co-evolve with their host galaxies</strong></a>
+								MNRAS, 470, 1559
+								<em>Simmons, B. D., <strong>Smethurst, R. J.</strong> &amp; Lintott, C. J. (2017)</em>
+								<br/>
+								In this paper we investigated how supermassive black holes grow in the absence of mergers using a sample of 101 disc-dominated galaxies. Comparing black hole masses to conservative upper limits on bulge masses, we show that the black holes in the sample are typically larger than expected if processes creating bulges are also the primary driver of black hole growth. We suggest that more fundamental processes which contribute to galaxy assembly are also responsible for black hole growth.
+								</p>
+								<br/>
+
+								<h3 id="studentpapers">Papers led by my PhD students</h3>
+								<p>The papers below were led by PhD (DPhil) students I have supervised at the University of Oxford. See the <a href="#students">Students</a> page for more about my research group.</p>
+
+								<h4>Sophie Jewell (DPhil student)</h4>
+
+								<p><a href="https://arxiv.org/abs/2609.22434"><strong>Galaxy–SMBH co-evolution in 2435 DESI disc galaxies and merger-free BH growth in bulgeless discs</strong></a>
+								MNRAS, 552, stag1783
+								<em><u>Jewell, S. M.</u>, <strong>Smethurst, R. J.</strong> et al. (2026)</em>
+								<br/>
+								Using DESI spectra, we assemble a sample of 2,435 disc-dominated galaxies hosting broad-line AGN and identify 546 bulgeless galaxies within it: a factor of more than five larger than pre-existing samples. The bulgeless galaxies follow the same black hole mass–stellar mass relation as the general disc galaxy sample, but disagree with galaxies with some bulge component in the black hole mass–bulge mass relation (at &gt;7σ). This is the opposite of what is expected from merger-driven co-evolution, suggesting secular growth is significant in establishing the observed scaling relations.
+								</p>
+
+								<h4>Tobias Géron (DPhil, 2019–2023)</h4>
+
+								<p><a href="https://arxiv.org/abs/2604.03389"><strong>The role of baryonic and dark matter in bar kinematics</strong></a>
+								ApJ, 1007, 47
+								<em><u>Géron, T.</u>, Zhu, K., Campbell, S., Lintott, C., <strong>Smethurst, R. J.</strong> &amp; Tahmasebzadeh, B. (2026)</em>
+								<br/>
+								Combining bar pattern speeds measured with the Tremaine-Weinberg method with mass estimates from Jeans anisotropic models for 30 MaNGA galaxies, we find a significant (&gt;4σ) anti-correlation between bar pattern speed and both stellar and total dynamical mass. The slowest bars reside in the most massive galaxies, providing observational support for the slowing down of bars predicted by simulations.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/2505.01421"><strong>Galaxy Zoo CEERS: bar fractions up to z ~ 4.0</strong></a>
+								ApJ, 987, 74
+								<em><u>Géron, T.</u>, <strong>Smethurst, R. J.</strong> et al. (2025)</em>
+								<br/>
+								Using Galaxy Zoo classifications of JWST CEERS images, we find that the bar fraction in disc galaxies decreases with redshift, from 25% at 0.5 &lt; z &lt; 1.0 to 3% at 3.0 &lt; z &lt; 4.0, although these should be interpreted as lower limits. We nevertheless find a significant number of bars up to z = 2.5, implying that discs are dynamically cool or baryon-dominated at these epochs and that bar-driven secular evolution likely plays an important role at higher redshifts.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/2405.05960"><strong>The effects of bar strength and kinematics on galaxy evolution: slow strong bars affect their hosts the most</strong></a>
+								ApJ, 973, 129
+								<em><u>Géron, T.</u>, <strong>Smethurst, R. J.</strong> et al. (2024)</em>
+								<br/>
+								Using radial profiles of star formation tracers from MaNGA, with bars classified as strong or weak by Galaxy Zoo DESI and as fast or slow using the Tremaine-Weinberg method, we find that strong bars in star-forming galaxies enhance star formation in their centres and beyond the bar ends while suppressing it along the bar. Slow bars have significantly higher star formation along the bar than fast bars, so a bar influences its host the most if it is both strong and slow.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/2302.05464"><strong>Galaxy Zoo: kinematics of strongly and weakly barred galaxies</strong></a>
+								MNRAS, 521, 1775
+								<em><u>Géron, T.</u>, <strong>Smethurst, R. J.</strong> et al. (2023)</em>
+								<br/>
+								We measure the bar pattern speeds and corotation radii of 225 barred galaxies from MaNGA using the Tremaine-Weinberg method: the largest sample this method had been applied to. Strongly barred galaxies have lower pattern speeds than weakly barred galaxies, suggesting that strong bars are more evolved, having exchanged more angular momentum with their hosts.
+								</p>
+
+								<p><a href="https://arxiv.org/abs/2107.06913"><strong>Galaxy Zoo: stronger bars facilitate quenching in star-forming galaxies</strong></a>
+								MNRAS, 507, 4389
+								<em><u>Géron, T.</u>, <strong>Smethurst, R. J.</strong> et al. (2021)</em>
+								<br/>
+								Using Galaxy Zoo DECaLS classifications of strong and weak bars in a volume-limited sample of 1,867 disc galaxies, we find that the strong bar fraction is higher in quiescent galaxies than in star-forming galaxies, and that strong bars facilitate the quenching process in star-forming galaxies, with higher fibre star formation rates, lower gas masses and shorter depletion timescales than unbarred galaxies.
+								</p>
 							</article>
 
+						<!-- Students -->
+							<article id="students">
+								<h2 class="major">Students</h2>
+								<p>I have been lucky enough to work with some brilliant students at the University of Oxford. Below are the research students I have supervised, along with the papers they have led.</p>
+
+								<h3>PhD (DPhil) students</h3>
+								<p><b>Sophie Jewell</b> – DPhil, Wolfson College (2024 onwards)
+								<br/>
+								Galaxy–black hole co-evolution and merger-free black hole growth in bulgeless disc galaxies. Paper: <a href="https://arxiv.org/abs/2609.22434">Jewell et al. (2026), MNRAS</a>.
+								</p>
+								<p><b>Tobias Géron</b> – DPhil, St Cross College (2019–2023)
+								<br/>
+								The kinematics of galactic bars and their effects on their host galaxies. Papers: <a href="https://arxiv.org/abs/2107.06913">Géron et al. (2021), MNRAS</a>; <a href="https://arxiv.org/abs/2302.05464">Géron et al. (2023), MNRAS</a>; <a href="https://arxiv.org/abs/2405.05960">Géron et al. (2024), ApJ</a>; <a href="https://arxiv.org/abs/2505.01421">Géron et al. (2025), ApJ</a>; <a href="https://arxiv.org/abs/2604.03389">Géron et al. (2026), ApJ</a>.
+								</p>
+
+								<h3>Masters (MPhys) students</h3>
+								<p><b>Natalia Puczek</b> – MPhys, Christ Church (2023–2024); now a DPhil student at the University of Oxford
+								<br/>
+								Paper: <a href="https://arxiv.org/abs/2511.02054">Puczek et al. (2026), MNRAS</a> – bars in low-density environments rotate faster than bars in dense regions.
+								</p>
+								<p><b>Khanh Giang</b> – MPhys, Exeter College (2021–2022)</p>
+								<p><b>Thomas Plews</b> – MPhys, Brasenose College (2019–2020)</p>
+
+								<h3>Summer students</h3>
+								<p><b>Jonah Powley</b> – now a DPhil student at the University of Cambridge
+								<br/>
+								Paper: <a href="https://arxiv.org/abs/2604.11905">Powley et al. (2026), MNRAS</a> – introducing ΔV<sub>⋆−g</sub>, a new universal kinematic disturbance parameter.
+								</p>
+								<br/>
+
+								<h3 id="apply">Can I apply to do a research project with you?</h3>
+								<p>All research students, whether PhD (DPhil), Masters or summer students, have to apply through the official University of Oxford application channels. I'm not able to take on students outside of these routes.</p>
+								<p><b>PhD (DPhil) students:</b> Unfortunately I do not have funding to support a PhD student at the moment. However, my colleagues in the Astrophysics department at Oxford do, and work on a huge range of exciting topics. You can find all the information on the DPhil in Astrophysics, including projects and how to apply, on the <a href="https://www.physics.ox.ac.uk/study/postgraduates/dphil-astrophysics">Oxford Astrophysics DPhil webpage</a>.</p>
+								<p><b>Summer students:</b> Undergraduate students are welcome to apply to the Oxford Astrophysics department's paid <a href="https://www.physics.ox.ac.uk/research/subdepartment/astrophysics/astrophysics-summer-research-programme">Astrophysics Summer Research Programme</a>, where you work with a researcher in the department on a project over the summer.</p>
+							</article>
+
+						<!-- Awards -->
 							<article id="awards">
 								<h2 class="major">Awards</h2>
-								<!-- <span class="image main"><img src="images/smethurst_C4news-EHT.png" /></a></span> -->
 								<p>
-								I have been very fortunate to be awarded prizes for both my research and my science communication efforts in recent years. My YouTube channel, '<i>Dr Becky</i>', which I produce, film and edit content for each week has over 380,000 subscribers and 24 million total views (and counting!) is considered to be broadcast quality. 
-								</p>	
-								<p>Royal Astronomical Society <a href=https://ras.ac.uk/sites/default/files/RAS%20Winton%20Award%20(A)%20-%20Dr%20Rebecca%20Smethurst.pdf>Winton Award for 2022</a> for research</p> 
-								<p>Institute of Physics Mary Somerville Bronze Medal 2020</p>
-								<p>Caroline Herschel Prize Lectureship 2020</p>
-								<p>Royal Astronomical Society Group Prize 2019</p>
-								<p>Vice Chancellor's Public Engagement with Research Prize 2019</p>
+								I have been very fortunate to be awarded prizes for both my research and my science communication efforts. My YouTube channel, '<a href="https://www.youtube.com/drbecky"><i>Dr Becky</i></a>', which I research, film and edit each week, has nearly 900,000 subscribers and over 120 million total views (and counting!).
+								</p>
+								<p><b>Royal Astronomical Society <a href="https://ras.ac.uk/sites/default/files/RAS%20Winton%20Award%20(A)%20-%20Dr%20Rebecca%20Smethurst.pdf">Winton Award 2022</a></b> – for research by a post-doctoral fellow in astronomy whose career has shown the most promising development</p>
+								<p><b><a href="https://ras.ac.uk/news-and-press/news/dr-rebecca-smethurst-wins-2022-ras-research-fellowship">Royal Astronomical Society Research Fellowship 2022</a></b> – <i>The contribution of non-merger processes to SMBH growth</i></p>
+								<p><b>Institute of Physics <a href="https://www.iop.org/about/awards/2020-mary-somerville-medal-and-prize">Mary Somerville Medal and Prize 2020</a></b> – for exceptional early career contributions to public engagement in physics through the 'Dr Becky' YouTube channel</p>
+								<p><b><a href="https://ras.ac.uk/news-and-press/news/dr-rebecca-smethurst-wins-caroline-herschel-prize-lectureship">Caroline Herschel Prize Lectureship 2020</a></b> – for achievements in both research and science communication, with lecture title: "Supermassive black holes: the ultimate galaxy killers?"</p>
+								<p><b>Royal Astronomical Society Group Prize 2019</b></p>
+								<p><b>University of Oxford Vice Chancellor's Public Engagement with Research Award 2019</b> – for efforts in public engagement with the 'Dr Becky' YouTube channel</p>
 								<p>Institute of Physics Early Career Physics Communicators Finalist 2015</p>
-								<p>FameLab UK National Final, April 2014, Audience Winner & Judges Runner-up</p>
+								<p>FameLab UK National Final, April 2014, Audience Winner &amp; Judges Runner-up</p>
 								<p>Parent's Association Prize for Leadership, September 2008, Bolton School Girls' Division</p>
 								<p>Prize for Achievement in Physics, September 2008, Bolton School Girls' Division</p>
-							
 							</article>
 
 							<article id="software">
@@ -337,7 +441,6 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 									</ol>
 									<h4>Icons</h4>
 									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
 										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
 										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
 										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
